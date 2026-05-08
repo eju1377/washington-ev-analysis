@@ -62,3 +62,7 @@ H<sub>1</sub>: There is a significant difference between the ranges of BEVs and 
 
 The results of the T-Test have a p-value of less than 0.05 so we reject the null hypothesis, meaning that there is a significant difference between the ranges of the vehicle types. There is a difference of 8.7 between the average ranges. 
 
+## BEV vs. PHEV
+I wanted to explore the differences between the vehicle types. 80% of the vehicles are BEVs and 20% are PHEVs. I then created a plot that shows the top 10 Makes for each type.
+<img width="846" height="388" alt="image" src="https://github.com/user-attachments/assets/ac61da94-e3ba-4125-981c-9002dd7f150c" />
+This shows that Tesla dominates the BEV market in Washington, while many different Makes hold a piece of the PHEV market, although Toyota has the highest number. 
