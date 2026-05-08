@@ -65,4 +65,8 @@ The results of the T-Test have a p-value of less than 0.05 so we reject the null
 ## BEV vs. PHEV
 I wanted to explore the differences between the vehicle types. 80% of the vehicles are BEVs and 20% are PHEVs. I then created a plot that shows the top 10 Makes for each type.
 <img width="846" height="388" alt="image" src="https://github.com/user-attachments/assets/ac61da94-e3ba-4125-981c-9002dd7f150c" />
-This shows that Tesla dominates the BEV market in Washington, while many different Makes hold a piece of the PHEV market, although Toyota has the highest number. 
+This shows that Tesla dominates the BEV market in Washington, while many different Makes hold a piece of the PHEV market, although Toyota has the highest share. 
+
+## Top 5 Models
+<img width="710" height="435" alt="image" src="https://github.com/user-attachments/assets/1fc539e3-758a-4c8d-abc7-a637f5dd0704" />
+This shows that 3 of the top 5 models are made by Tesla. 
