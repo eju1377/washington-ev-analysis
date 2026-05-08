@@ -2,7 +2,7 @@
 Data analysis on electric vehicle data from Washington State DOL for R final Project
 
 ## About the Data
-I found the [Electric Vehicle Population](https://data.wa.gov/Transportation/Electric-Vehicle-Population-Data/f6w7-q2d2/about_data) Data on [data.gov](https://data.gov/) and contains data about electric vehicles registered in the state of Washington. There are 16 columns:
+I found the [Electric Vehicle Population](https://catalog.data.gov/dataset/electric-vehicle-population-data?from_hint=eyJzb3J0IjoicG9wdWxhcml0eSJ9) Data on [data.gov](https://data.gov/) and contains data about electric vehicles registered in the state of Washington. There are 16 columns:
 
 1. `VIN (1-10)` - The 1st 10 characters of each vehicle's Vehicle Identification Number (VIN).
 
