@@ -53,3 +53,6 @@ I removed the records that were located outside of Washington and this removed t
 ## Exploratory Data Analysis
 I took a summary of the `Electric Range` and noticed that the Minimum, 1st Quartile, and Median were all 0. With some futher analysis, I found that over half of the registered electric vehicles had a recorded range of 0. This is because the battery ranges of many vehicles have not been researched, mostly those manufactured during the past 5 years. I then generated a chart that showed the distribution of range without vehicles with a range of 0. 
 <img width="606" height="383" alt="image" src="https://github.com/user-attachments/assets/c2b37a80-91fc-420c-83fe-cb1855a6e832" />
+There seems to be 2 clusters of ranges. My hypothesis was that it was due to 2 vehicle types, Battery Electric Vehicles (BEVs) and Plug-in Hybrid Electric Vehicles (PHEVs), being recorded in the data.
+
+
