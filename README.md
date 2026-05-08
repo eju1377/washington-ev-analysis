@@ -55,4 +55,10 @@ I took a summary of the `Electric Range` and noticed that the Minimum, 1st Quart
 <img width="606" height="383" alt="image" src="https://github.com/user-attachments/assets/c2b37a80-91fc-420c-83fe-cb1855a6e832" />
 There seems to be 2 clusters of ranges. My hypothesis was that it was due to 2 vehicle types, Battery Electric Vehicles (BEVs) and Plug-in Hybrid Electric Vehicles (PHEVs), being recorded in the data.
 
+## T-Test BEV vs. PHEV ranges
+H<sub>0</sub>: there is no significant difference between the ranges of BEVs and PHEVs.
+
+H<sub>1</sub>: There is a significant difference between the ranges of BEVs and PHEVs.
+
+The results of the T-Test have a p-value of less than 0.05 so we reject the null hypothesis, meaning that there is a significant difference between the ranges of the vehicle types. There is a difference of 8.7 between the average ranges. 
 
