@@ -2,7 +2,7 @@
 Data analysis on electric vehicle data from Washington State DOL for R final Project
 
 ## About the Data
-This dataset comes from [data.gov](https://data.gov/) and contains data about electric vehicles registered in the state of Washington. There are 16 columns:
+I found the [Electric Vehicle Population](https://data.wa.gov/Transportation/Electric-Vehicle-Population-Data/f6w7-q2d2/about_data) Data on [data.gov](https://data.gov/) and contains data about electric vehicles registered in the state of Washington. There are 16 columns:
 
 1. `VIN (1-10)` - The 1st 10 characters of each vehicle's Vehicle Identification Number (VIN).
 
@@ -35,3 +35,20 @@ the 2019 legislative session.
 16.  `Electric Utility` - This is the electric power retail service territories serving the address of the registered vehicle. All ownership types for areas in Washington are included: federal, investor owned, municipal,   political subdivision, and cooperative. If the address for the registered vehicle falls into an area with overlapping electric power retail service territories then a single pipe | delimits utilities of same TYPE and a double pipe || delimits utilities of different types. We combined vehicle address and Homeland Infrastructure Foundation Level Database (HIFLD) Retail_Service_Territories feature layer using a geographic information system to assign values for this field. Blanks occur for vehicles with addresses outside of Washington or for addresses falling into areas in Washington not containing a mapped electric power retail service territory in the source data.
 
 17.  `2020 Census Tract` - The census tract identifier is a combination of the state, county, and census tract codes as assigned by the United States Census Bureau in the 2020 census, also known as Geographic Identifier (GEOID). 
+
+
+## Cleaning the Data
+I removed any duplicate rows and checked for null values. There were 739 null values in the data. The following columns contained null values:
+* `Postal Code` - 12 null
+* `Electric Range` - 12 null
+* `Legislative District` - 703 null
+* `2020 Census Tract` - 12 null
+
+I removed the records that were located outside of Washington and this removed the majority of the null values. Only these nulls remain:
+
+* `Electric Range` - 12 null
+* `Legislative District` - 1 null
+
+
+## Exploratory Data Analysis
+I took a summary of the `Electric Range` and noticed that the Minimum, 1st Quartile, and Median were all 0. With some futher analysis, I found that over half of the registered electric vehicles had a recorded range of 0. This is because the battery ranges of many vehicles have not been researched, mostly those manufactured during the past 5 years. I then generated a chart that showed the distribution of range without vehicles with a range of 0. 
